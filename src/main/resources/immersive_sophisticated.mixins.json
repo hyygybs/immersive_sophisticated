@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.hyygybs.immersivesophisticated.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "immersive_sophisticated.refmap.json",
+  "minVersion": "0.8",
+  "client": [
+    "StorageScreenBaseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
